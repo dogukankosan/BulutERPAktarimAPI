@@ -1,0 +1,24 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.msi
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.rsuser
+**/Properties/PublishProfiles/
+
+# NuGet
+packages/
+*.nupkg
+
+# Local data and secrets
+*.db
+*.db-shm
+*.db-wal
+appsettings.Local.json
+appsettings.Production.json
