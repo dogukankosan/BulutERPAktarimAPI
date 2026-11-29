@@ -1,5 +1,6 @@
 # BulutERPAktarimAPI
 
+
 <p align="center">
   <img src="https://img.shields.io/github/license/dogukankosan/BulutERPAktarimAPI" alt="License"/>
   <img src="https://img.shields.io/github/stars/dogukankosan/BulutERPAktarimAPI" alt="Stars"/>
@@ -67,6 +68,8 @@
 ---
 
 ## Ekranlar
+
+<img width="1323" height="744" alt="XX" src="https://github.com/user-attachments/assets/d846c3b1-2de5-4706-a92d-f12495aba68a" />
 
 Uygulamada bulunan formlar ve işlevleri:
 
